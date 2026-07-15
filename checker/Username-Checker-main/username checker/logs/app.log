@@ -1,0 +1,2 @@
+2026-07-15 07:14:08,379 | INFO | main | healthcheck={'settings_ok': True, 'db_ok': True, 'proxies_file_ok': True, 'proxy_count': 0}
+2026-07-15 07:15:10,514 | INFO | main | healthcheck={'settings_ok': True, 'db_ok': True, 'proxies_file_ok': True, 'proxy_count': 0}
